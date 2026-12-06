@@ -55,13 +55,10 @@
 
 | Project | What it is |
 |---|---|
-| [**Nid Academy**](https://www.nidacademy.org) | Free, practical tutorials on AI, automation, WordPress, SEO and digital marketing. |
-| [**Koora Updates**](https://kooraupdates.com) | Live football scores, fixtures, results and news. |
-| [**COD Store**](https://www.cod-theme.com) | Live demo of the COD Store theme and COD Manager Pro plugin. |
+| [**DigiDraw**](https://digidraw.si) | AI whiteboard app: describe an idea and get an editable diagram, workflow, mind map or slides. |
+| [**COD Store**](https://www.cod-theme.com) | Live demo of the COD Store cash-on-delivery WooCommerce theme. |
+| [**COD Manager Pro**](https://www.cod-theme.com) | Live demo of the COD Manager Pro plugin for confirming, shipping and collecting COD orders. |
 | [**Exotic Cars**](https://www.car-theme.online) | Live demo of the Exotic Cars car rental theme. |
-| [**ArtGeni**](https://image2prompt2.vercel.app) | Turn any image into an AI prompt. |
-| [**Pixtra**](https://pixtra-zeta.vercel.app) | AI image prompt generator for Midjourney, Stable Diffusion, DALL-E and more. |
-| [**WP Recipe Genie**](https://www.nidacademy.org/wp-recipe-genie/) | A beginner-friendly WordPress plugin that helps food bloggers create SEO-optimized recipe posts. |
 
 ## 🎥 Learn with us
 
