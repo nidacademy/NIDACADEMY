@@ -68,5 +68,16 @@
     "zip": "exotic-cars.zip",
     "color": "a8742f",
     "description": "A complete car rental website: fleet manager, online booking with Stripe deposits, customer emails, a profit dashboard, and 7 languages with Arabic right to left."
+  },
+  {
+    "repo": "digidraw",
+    "name": "DigiDraw",
+    "type": "AI whiteboard app",
+    "alt": "DigiDraw AI whiteboard app",
+    "banner": ".github/images/banner.webp",
+    "branch": "master",
+    "download": "https://digidraw.si/download/",
+    "color": "6440f0",
+    "description": "Describe an idea and the AI draws it as a diagram, workflow, mind map or slides you can keep editing. For Mac, Windows and Linux, in English and Arabic."
   }
 ]

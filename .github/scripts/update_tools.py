@@ -39,11 +39,15 @@ def is_public(repo):
 def card(t):
     base = f"https://github.com/{OWNER}/{t['repo']}"
     n = t["name"]
+    # Optional: "branch" if the repo's default branch is not main, and "download" for a full
+    # download page URL instead of a .zip in the latest release.
+    branch = t.get("branch", "main")
+    download = t.get("download") or f"{base}/releases/latest/download/{t['zip']}"
     return f"""    <td width="50%" valign="top">
-      <a href="{base}"><img src="{base}/raw/main/{t['banner']}" alt="{t['alt']}"></a>
+      <a href="{base}"><img src="{base}/raw/{branch}/{t['banner']}" alt="{t['alt']}"></a>
       <h3><a href="{base}">{n}</a> · {t['type']}</h3>
       <p>{t['description']}</p>
-      <a href="{base}/releases/latest/download/{t['zip']}"><img src="https://img.shields.io/badge/Download-free-{t['color']}?style=for-the-badge" alt="Download {n}"></a>
+      <a href="{download}"><img src="https://img.shields.io/badge/Download-free-{t['color']}?style=for-the-badge" alt="Download {n}"></a>
       <a href="{base}/releases/latest"><img src="https://img.shields.io/github/v/release/{OWNER}/{t['repo']}?style=for-the-badge&label=version&color=3b3b3b" alt="{n} version"></a>
     </td>"""
 
