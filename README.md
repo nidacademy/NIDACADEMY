@@ -12,16 +12,6 @@
   <a href="https://twitter.com/NidacademyAr"><img src="https://img.shields.io/badge/X-@NidacademyAr-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
 </p>
 
-## Nid Academy
-
-**Nid Academy** is a Moroccan 🇲🇦 technology education platform with practical, free tutorials on **Artificial Intelligence (AI), automation, WordPress, SEO, digital marketing** and other modern technologies.
-
-- 🧠 **Learn** to use powerful digital tools
-- 🛠 **Build** real-world projects, step by step
-- 🚀 **Develop** practical digital skills, **for free**
-
-The tools we build for our own sites are shared below, free and open source.
-
 ## 🛠 Free tools
 
 <!-- TOOLS:START -->
