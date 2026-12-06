@@ -1,23 +1,24 @@
 [
   {
-    "repo": "nail-niche",
-    "name": "Nail Niche",
-    "type": "WordPress theme",
-    "alt": "Nail Niche WordPress theme",
+    "repo": "digidraw",
+    "name": "DigiDraw",
+    "type": "AI whiteboard app",
+    "alt": "DigiDraw AI whiteboard app",
     "banner": ".github/images/banner.webp",
-    "zip": "nail-niche.zip",
-    "color": "c2255c",
-    "description": "A plain, photo-first theme for nail and beauty blogs: 7 home page designs, a Pinterest Save button on every photo, and automatic updates."
+    "branch": "master",
+    "download": "https://digidraw.si/download/",
+    "color": "6440f0",
+    "description": "Describe an idea and the AI draws it as a diagram, workflow, mind map or slides you can keep editing. For Mac, Windows and Linux, in English and Arabic."
   },
   {
-    "repo": "pin-poster",
-    "name": "Pin Poster",
-    "type": "WordPress plugin",
-    "alt": "Pin Poster WordPress plugin",
+    "repo": "car-rental-theme",
+    "name": "Exotic Cars",
+    "type": "WordPress theme",
+    "alt": "Exotic Cars car rental WordPress theme",
     "banner": ".github/images/banner.webp",
-    "zip": "pin-poster.zip",
-    "color": "8f2d4f",
-    "description": "Writes nail-idea blog posts with AI, makes a Pinterest-size image for every look, and sends them to Pinterest through Buffer, by hand or on a schedule."
+    "zip": "exotic-cars.zip",
+    "color": "a8742f",
+    "description": "A complete car rental website: fleet manager, online booking with Stripe deposits, customer emails, a profit dashboard, and 7 languages with Arabic right to left."
   },
   {
     "repo": "cod-store",
@@ -40,6 +41,26 @@
     "description": "Confirm, ship and collect cash-on-delivery orders in one work queue, print shipping labels, and see your real profit and what couriers still owe you."
   },
   {
+    "repo": "nail-niche",
+    "name": "Nail Niche",
+    "type": "WordPress theme",
+    "alt": "Nail Niche WordPress theme",
+    "banner": ".github/images/banner.webp",
+    "zip": "nail-niche.zip",
+    "color": "c2255c",
+    "description": "A plain, photo-first theme for nail and beauty blogs: 7 home page designs, a Pinterest Save button on every photo, and automatic updates."
+  },
+  {
+    "repo": "pin-poster",
+    "name": "Pin Poster",
+    "type": "WordPress plugin",
+    "alt": "Pin Poster WordPress plugin",
+    "banner": ".github/images/banner.webp",
+    "zip": "pin-poster.zip",
+    "color": "8f2d4f",
+    "description": "Writes nail-idea blog posts with AI, makes a Pinterest-size image for every look, and sends them to Pinterest through Buffer, by hand or on a schedule."
+  },
+  {
     "repo": "koora-dash",
     "name": "Koora Dash",
     "type": "WordPress theme",
@@ -58,26 +79,5 @@
     "zip": "koora-autowriter.zip",
     "color": "2563eb",
     "description": "Turns football RSS feeds into original, Rank Math-ready news articles with AI (any OpenRouter model), with branded featured images and source links."
-  },
-  {
-    "repo": "car-rental-theme",
-    "name": "Exotic Cars",
-    "type": "WordPress theme",
-    "alt": "Exotic Cars car rental WordPress theme",
-    "banner": ".github/images/banner.webp",
-    "zip": "exotic-cars.zip",
-    "color": "a8742f",
-    "description": "A complete car rental website: fleet manager, online booking with Stripe deposits, customer emails, a profit dashboard, and 7 languages with Arabic right to left."
-  },
-  {
-    "repo": "digidraw",
-    "name": "DigiDraw",
-    "type": "AI whiteboard app",
-    "alt": "DigiDraw AI whiteboard app",
-    "banner": ".github/images/banner.webp",
-    "branch": "master",
-    "download": "https://digidraw.si/download/",
-    "color": "6440f0",
-    "description": "Describe an idea and the AI draws it as a diagram, workflow, mind map or slides you can keep editing. For Mac, Windows and Linux, in English and Arabic."
   }
 ]

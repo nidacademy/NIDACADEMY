@@ -28,6 +28,22 @@ The tools we build for our own sites are shared below, free and open source.
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/NIDACADEMY/digidraw"><img src="https://github.com/NIDACADEMY/digidraw/raw/master/.github/images/banner.webp" alt="DigiDraw AI whiteboard app"></a>
+      <h3><a href="https://github.com/NIDACADEMY/digidraw">DigiDraw</a> · AI whiteboard app</h3>
+      <p>Describe an idea and the AI draws it as a diagram, workflow, mind map or slides you can keep editing. For Mac, Windows and Linux, in English and Arabic.</p>
+      <a href="https://digidraw.si/download/"><img src="https://img.shields.io/badge/Download-free-6440f0?style=for-the-badge" alt="Download DigiDraw"></a>
+      <a href="https://github.com/NIDACADEMY/digidraw/releases/latest"><img src="https://img.shields.io/github/v/release/NIDACADEMY/digidraw?style=for-the-badge&label=version&color=3b3b3b" alt="DigiDraw version"></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/NIDACADEMY/car-rental-theme"><img src="https://github.com/NIDACADEMY/car-rental-theme/raw/main/.github/images/banner.webp" alt="Exotic Cars car rental WordPress theme"></a>
+      <h3><a href="https://github.com/NIDACADEMY/car-rental-theme">Exotic Cars</a> · WordPress theme</h3>
+      <p>A complete car rental website: fleet manager, online booking with Stripe deposits, customer emails, a profit dashboard, and 7 languages with Arabic right to left.</p>
+      <a href="https://github.com/NIDACADEMY/car-rental-theme/releases/latest/download/exotic-cars.zip"><img src="https://img.shields.io/badge/Download-free-a8742f?style=for-the-badge" alt="Download Exotic Cars"></a>
+      <a href="https://github.com/NIDACADEMY/car-rental-theme/releases/latest"><img src="https://img.shields.io/github/v/release/NIDACADEMY/car-rental-theme?style=for-the-badge&label=version&color=3b3b3b" alt="Exotic Cars version"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/NIDACADEMY/cod-store"><img src="https://github.com/NIDACADEMY/cod-store/raw/main/.github/images/banner-store-v2.webp" alt="COD Store WooCommerce theme"></a>
       <h3><a href="https://github.com/NIDACADEMY/cod-store">COD Store</a> · WooCommerce theme</h3>
       <p>A fast cash-on-delivery store theme for Arabic stores: order form on the product page, WhatsApp ordering, quantity offers and a currency switcher.</p>
@@ -40,22 +56,6 @@ The tools we build for our own sites are shared below, free and open source.
       <p>Confirm, ship and collect cash-on-delivery orders in one work queue, print shipping labels, and see your real profit and what couriers still owe you.</p>
       <a href="https://github.com/NIDACADEMY/cod-manager-pro/releases/latest/download/cod-manager-pro.zip"><img src="https://img.shields.io/badge/Download-free-4338ca?style=for-the-badge" alt="Download COD Manager Pro"></a>
       <a href="https://github.com/NIDACADEMY/cod-manager-pro/releases/latest"><img src="https://img.shields.io/github/v/release/NIDACADEMY/cod-manager-pro?style=for-the-badge&label=version&color=3b3b3b" alt="COD Manager Pro version"></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/NIDACADEMY/car-rental-theme"><img src="https://github.com/NIDACADEMY/car-rental-theme/raw/main/.github/images/banner.webp" alt="Exotic Cars car rental WordPress theme"></a>
-      <h3><a href="https://github.com/NIDACADEMY/car-rental-theme">Exotic Cars</a> · WordPress theme</h3>
-      <p>A complete car rental website: fleet manager, online booking with Stripe deposits, customer emails, a profit dashboard, and 7 languages with Arabic right to left.</p>
-      <a href="https://github.com/NIDACADEMY/car-rental-theme/releases/latest/download/exotic-cars.zip"><img src="https://img.shields.io/badge/Download-free-a8742f?style=for-the-badge" alt="Download Exotic Cars"></a>
-      <a href="https://github.com/NIDACADEMY/car-rental-theme/releases/latest"><img src="https://img.shields.io/github/v/release/NIDACADEMY/car-rental-theme?style=for-the-badge&label=version&color=3b3b3b" alt="Exotic Cars version"></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/NIDACADEMY/digidraw"><img src="https://github.com/NIDACADEMY/digidraw/raw/master/.github/images/banner.webp" alt="DigiDraw AI whiteboard app"></a>
-      <h3><a href="https://github.com/NIDACADEMY/digidraw">DigiDraw</a> · AI whiteboard app</h3>
-      <p>Describe an idea and the AI draws it as a diagram, workflow, mind map or slides you can keep editing. For Mac, Windows and Linux, in English and Arabic.</p>
-      <a href="https://digidraw.si/download/"><img src="https://img.shields.io/badge/Download-free-6440f0?style=for-the-badge" alt="Download DigiDraw"></a>
-      <a href="https://github.com/NIDACADEMY/digidraw/releases/latest"><img src="https://img.shields.io/github/v/release/NIDACADEMY/digidraw?style=for-the-badge&label=version&color=3b3b3b" alt="DigiDraw version"></a>
     </td>
   </tr>
 </table>
